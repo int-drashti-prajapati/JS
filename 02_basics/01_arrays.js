@@ -26,12 +26,28 @@ console.log(myArray);
 console.log(myArray.includes(10));
 console.log(myArray.indexOf(4))
 
-//join
+//split  String -> Array
+let str = "hiee, I am Drashhti"
+console.log(str.split(" "));
+
+
+//join Array -> String
 const newArr = myArray.join()
 
 console.log(myArray);
 console.log(newArr); //converts the array into string
 console.log(typeof newArr) //string
+
+const elements = ["Fire", "Air", "Water"];
+
+console.log(elements.join());
+// Expected output: "Fire,Air,Water"
+
+console.log(elements.join(""));
+// Expected output: "FireAirWater"
+
+console.log(elements.join("-"));
+// Expected output: "Fire-Air-Water"
 
 
 //slice, splice
@@ -49,6 +65,13 @@ const myn2 = myArray.splice(1,3) // Removes the spliced elements from the array
 console.log(myn2);
 
 console.log(myArray);
+
+ 
+
+
+
+
+
 
 
 
