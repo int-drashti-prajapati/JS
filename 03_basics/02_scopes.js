@@ -60,3 +60,13 @@ const addtwo = function(num) {  // Expression
     return num +2
 }
  console.log(addtwo(5))
+
+ globalThis.ne = "Drashti";
+
+const sayName1 = () => {
+  console.log(globalThis.ne);
+};
+
+sayName1();
+
+ 
