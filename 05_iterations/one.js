@@ -50,8 +50,11 @@ for (let index = 1; index < 20; index++) {
 
 // console.log([] + []);
 console.log({} + {});
+console.log(typeof typeof 1);
+
 
 class Test {
+
   static show() {
     console.log(this);
   }
@@ -61,5 +64,12 @@ Test.show();
 console.log("5" - 2);
 console.log("5"  + 2);
 
+for (let step = 0; step < 5; step++) {
+  // Runs 5 times, with values of step 0 through 4.
+  console.log("Walking east one step");
+}
 
 
+
+console.log([10, 20, 30].reduce((a, b) => a + b));
+console.log([].reduce((a, b) => a + b),1);
