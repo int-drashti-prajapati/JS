@@ -1,0 +1,32 @@
+<!-- Pattern 2: The program should prompt the user to enter the length of the pattern. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pattern 4</title>
+</head>
+<body>
+    <script>
+        let n;
+        let str = "";
+        do{
+            n = Number(prompt("Enter a number: "))
+            if(n%2 == 0){
+                alert("Length must be any odd Number!!")
+            } else{
+                for (let i = 1; i <= 2*n; i++) {
+                    for (let j = 1; j <= (i > n ? 2*n - i: i) ; j++) {
+                        str+="*";              
+                    }
+                    str+="\n";       
+                }
+                console.log(str);
+            }
+           }while(n%2 ===  0)
+        
+        
+        
+    </script>
+</body>
+</html>
