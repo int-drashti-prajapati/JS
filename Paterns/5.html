@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Pattern 5</title>
+</head>
+<body>
+
+<script>
+    let n = Number(prompt("Enter a number: "));
+    let str = "";
+
+    for (let i = 0; i < 2 * n - 1; i++) {
+        let s1 = i < n ? i + 1 : 2 * n - i - 1;       
+       
+        for (let j = 1; j < s1; j++) {
+            str += " ";
+        }        
+        for (let j = s1; j <= n; j++) {
+            str += j + " ";
+        }
+        str += "\n";
+    }
+
+    console.log(str);
+</script>
+
+</body>
+</html>
+
+
